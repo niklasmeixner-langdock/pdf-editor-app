@@ -1,0 +1,39 @@
+src/store.ts
+  s_b0d5b3bbb45194::t_b836f78c85ab1d 1-146
+src/editor.ts
+  s_b0d5b3bbb45194::t_3ae054c34df48d 1-1154
+src/types.ts
+  s_b0d5b3bbb45194::t_93d53c07d07427 1-129,131-170
+package.json
+  s_b0d5b3bbb45194::t_1e67758b34f34b 1-36
+src/pdf-render.ts
+  s_b0d5b3bbb45194::t_50bab186cc485c 1-32,34-102,104-177
+server.ts
+  s_b0d5b3bbb45194::t_48a86dd8608115 1-195
+main.ts
+  s_b0d5b3bbb45194::t_6b35405c2ac5dc 1-166
+README.md
+  s_b0d5b3bbb45194::t_cc1dfc75e2f711 1-56
+src/pdf-export.ts
+  s_b0d5b3bbb45194::t_6cda76885949c4 1-291
+mcp-app.html
+  s_b0d5b3bbb45194::t_c4d98709361b6c 1-116
+src/mcp-app.ts
+  s_b0d5b3bbb45194::t_5b338959e5b4de 1-387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "75bfddb2cd6e2dd4c5040835d7debce21f5a3b33",
+  "prompts": {},
+  "sessions": {
+    "s_b0d5b3bbb45194": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ea5da182-9701-4bbd-af65-d0034d947aae",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "Niklas Meixner <niklasmeixner@MacBook-Pro-von-Niklas.local>"
+    }
+  }
+}
