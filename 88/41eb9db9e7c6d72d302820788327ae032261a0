@@ -1,0 +1,23 @@
+src/editor.ts
+  s_b0d5b3bbb45194::t_dcb9f94f179bfe 784-786
+src/pdf-render.ts
+  s_b0d5b3bbb45194::t_66eb6de56cc2e4 120-125
+  s_b0d5b3bbb45194::t_70c22b671a6d0e 12
+  s_b0d5b3bbb45194::t_1997b1284d3c6f 10-11,13-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "8841eb9db9e7c6d72d302820788327ae032261a0",
+  "prompts": {},
+  "sessions": {
+    "s_b0d5b3bbb45194": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ea5da182-9701-4bbd-af65-d0034d947aae",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "Niklas Meixner <niklasmeixner@MacBook-Pro-von-Niklas.local>"
+    }
+  }
+}
